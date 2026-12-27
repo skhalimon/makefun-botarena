@@ -1,4 +1,5 @@
-// BotArena entry (Node 22, standard library only): game/ is a static browser
+// BotArena entry (Node 22, standard library only; deterministic, offline):
+// game/ is a static browser
 // app (game/index.html plus classic scripts in game/src/, no library, no
 // network request) where deterministic bots duel in sealed-bid delivery
 // orders with replayable logs. This program hands it in: it copies game/ and
