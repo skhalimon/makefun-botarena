@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-arena.png",
+    "query": "?screen=arena&seed=42&a=sprint&b=taktik-v2&step=26"
+  },
+  {
+    "name": "2-replay.png",
+    "query": "?screen=replay&seed=42&a=sprint&b=taktik-v2&step=26"
+  },
+  {
+    "name": "3-leaderboard.png",
+    "query": "?screen=leaderboard"
+  },
+  {
+    "name": "4-versions.png",
+    "query": "?screen=versions&x=taktik-v1&y=taktik-v2&seeds=11,42,77"
+  }
+]
