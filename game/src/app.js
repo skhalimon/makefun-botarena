@@ -262,6 +262,18 @@
   $("dev-bots").innerHTML = '<div class="logtitle">Built-in bots</div><div class="botlist">' +
     B.REFERENCE_BOTS.map(function (b) { return "<b>" + esc(b.name) + "</b> (<code>" + esc(b.id) + "</code>) — " + esc(b.tagline); }).join("<br>") + "</div>";
 
+  // Keyboard: Space = play/pause in Arena, ←/→ = step in Arena and Replay.
+  document.addEventListener("keydown", function (e) {
+    if (/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) return;
+    var arenaVisible = !$("screen-arena").classList.contains("hidden");
+    var replayVisible = !$("screen-replay").classList.contains("hidden");
+    if (e.code === "Space" && arenaVisible) { e.preventDefault(); $("arena-play").click(); }
+    if (e.key === "ArrowRight" && arenaVisible) $("arena-fwd").click();
+    if (e.key === "ArrowLeft" && arenaVisible) $("arena-back").click();
+    if (e.key === "ArrowRight" && replayVisible) $("replay-fwd").click();
+    if (e.key === "ArrowLeft" && replayVisible) $("replay-back").click();
+  });
+
   // ---- init from URL params (also used for screenshots) ----
   var q = new URLSearchParams(location.search);
   fillBotSelect($("arena-a"), q.get("a") || "sprint");

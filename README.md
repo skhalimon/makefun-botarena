@@ -34,7 +34,7 @@ No build step and no network requests: `game/index.html` plus the classic script
 4. **Version comparison** — run bot version X and version Y (default Taktik v1 → v2) against the same three opponents on the same seeds; shows the score difference and lists every order where the result changed.
 5. **Developer** — the bot interface, plus JSON export and import of a full duel log. Import re-runs the duel from its seed and bots and verifies the hash matches exactly.
 
-URL parameters open a specific state, e.g. `?screen=replay&seed=42&a=sprint&b=taktik-v2&step=17` (this is how `shots.json` screenshots were taken).
+Keyboard: Space plays/pauses the arena, ←/→ step through arena and replay. URL parameters open a specific state, e.g. `?screen=replay&seed=42&a=sprint&b=taktik-v2&step=17` (this is how `shots.json` screenshots were taken).
 
 ## Bot interface
 
